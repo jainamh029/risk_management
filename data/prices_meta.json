@@ -1,5 +1,5 @@
 {
-  "downloaded_utc": "2026-12-02T18:00:20Z",
+  "downloaded_utc": "2026-12-03T21:58:53Z",
   "fewer_than_250_valid_prices": {
     "AVB": 1,
     "EA": 1,
@@ -11,7 +11,7 @@
   "internal_gap_counts": {
     "PARA": 2
   },
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-02",
   "listed_after_start": [
     "ABNB",
     "AGL",
@@ -30,13 +30,14 @@
     "VLTO",
     "WBD"
   ],
-  "n_dates": 1990,
-  "requested_end_exclusive": "2026-12-02",
+  "n_dates": 1991,
+  "requested_end_exclusive": "2026-12-03",
   "requested_start": "2019-01-01",
   "risk_free_note": "13-week T-bill yield in percent per year; analyses use its average over the analysis window",
   "risk_free_series": "^IRX",
   "source": "Yahoo Finance via yfinance, auto_adjust=True (split and dividend adjusted close)",
   "stopped_before_end": [
+    "AES",
     "AVB",
     "EA",
     "EQR",
@@ -513,6 +514,26 @@
       ],
       "tickers_refused": [],
       "utc": "2026-12-02T18:00:20Z"
+    },
+    {
+      "last_date_after": "2026-12-02",
+      "last_date_before": "2026-12-01",
+      "mode": "incremental",
+      "new_rows": 1,
+      "risk_free": "1 new day(s) appended",
+      "tickers_added": [],
+      "tickers_appended": 450,
+      "tickers_refreshed_in_full": [
+        "AVY",
+        "GS",
+        "HAL",
+        "LRCX",
+        "NVDA",
+        "ODFL",
+        "SLB"
+      ],
+      "tickers_refused": [],
+      "utc": "2026-12-03T21:58:53Z"
     }
   ]
 }
