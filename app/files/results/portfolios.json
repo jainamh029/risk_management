@@ -1,0 +1,210 @@
+{
+  "train_start": "2019-01-03",
+  "train_end": "2023-12-29",
+  "test_start": "2024-01-02",
+  "test_end": "2026-12-04",
+  "risk_free_train": 0.018844173310042487,
+  "risk_free_test": 0.04263360538936797,
+  "eligible_stocks": 436,
+  "benchmark_spy_test": {
+    "n_days": 735,
+    "start": "2024-01-02",
+    "end": "2026-12-04",
+    "mean_annual_return": 0.17014370442719057,
+    "annual_vol": 0.160786129220317,
+    "sharpe": 0.7930416613431999,
+    "total_return": 0.581928359531136,
+    "max_drawdown": -0.18755237333914432,
+    "hist_var_95_1d": 0.015303440872375257,
+    "hist_es_95_1d": 0.02322521462591892,
+    "hist_var_99_1d": 0.0268945107557856,
+    "hist_es_99_1d": 0.039761630030523645
+  },
+  "presets": {
+    "conservative": {
+      "preset": {
+        "min_sharpe": 0.5,
+        "min_max_drawdown": -0.2,
+        "max_hist_var99_1d": 0.02204792759220492,
+        "min_return_1y": null,
+        "max_stocks": 10,
+        "bounds": [
+          0.05,
+          0.25
+        ]
+      },
+      "n_passing_screen": 0,
+      "n_selected": 0,
+      "status": "not_constructed",
+      "reason": "0 stocks passed the screen; at least 4 are required. The screen was not relaxed."
+    },
+    "balanced": {
+      "preset": {
+        "min_sharpe": 0.3,
+        "min_max_drawdown": -0.3,
+        "max_hist_var99_1d": 0.028347335475692043,
+        "min_return_1y": null,
+        "max_stocks": 12,
+        "bounds": [
+          0.02,
+          0.3
+        ]
+      },
+      "n_passing_screen": 6,
+      "n_selected": 6,
+      "status": "constructed",
+      "tickers": [
+        "COR",
+        "PG",
+        "WMT",
+        "PEP",
+        "BRK-B",
+        "CL"
+      ],
+      "weights": {
+        "COR": 0.3,
+        "PG": 0.21165254858681198,
+        "WMT": 0.2999999999999999,
+        "PEP": 0.020000000000000302,
+        "BRK-B": 0.14834745141318784,
+        "CL": 0.02
+      },
+      "in_sample_train": {
+        "n_days": 1257,
+        "start": "2019-01-03",
+        "end": "2023-12-29",
+        "mean_annual_return": 0.18585213000285847,
+        "annual_vol": 0.18133242455783802,
+        "sharpe": 0.9210043769063867,
+        "total_return": 1.3285191223732178,
+        "max_drawdown": -0.19760641741912655,
+        "hist_var_95_1d": 0.015522030354643277,
+        "hist_es_95_1d": 0.024715686301202692,
+        "hist_var_99_1d": 0.02764703304657958,
+        "hist_es_99_1d": 0.04456663541860469
+      },
+      "out_of_sample_test": {
+        "n_days": 735,
+        "start": "2024-01-02",
+        "end": "2026-12-04",
+        "mean_annual_return": 0.22265533530450662,
+        "annual_vol": 0.14499702101596934,
+        "sharpe": 1.2415546792186292,
+        "total_return": 0.8561777703505606,
+        "max_drawdown": -0.1646044823313334,
+        "hist_var_95_1d": 0.01338344760655805,
+        "hist_es_95_1d": 0.01915117126956841,
+        "hist_var_99_1d": 0.02093915917839346,
+        "hist_es_99_1d": 0.030795054690288037
+      },
+      "equal_weight_same_holdings_test": {
+        "n_days": 735,
+        "start": "2024-01-02",
+        "end": "2026-12-04",
+        "mean_annual_return": 0.16092777751909,
+        "annual_vol": 0.1368291381977281,
+        "sharpe": 0.8645393348803987,
+        "total_return": 0.5558135181243054,
+        "max_drawdown": -0.14425753089614624,
+        "hist_var_95_1d": 0.013317693188940286,
+        "hist_es_95_1d": 0.017217304259245267,
+        "hist_var_99_1d": 0.018196103241145473,
+        "hist_es_99_1d": 0.024468395599910306
+      },
+      "test_ticker_days_without_return": 0
+    },
+    "aggressive": {
+      "preset": {
+        "min_sharpe": 0.1,
+        "min_max_drawdown": null,
+        "max_hist_var99_1d": null,
+        "min_return_1y": 0.05,
+        "max_stocks": 15,
+        "bounds": [
+          0.02,
+          0.3
+        ]
+      },
+      "n_passing_screen": 258,
+      "n_selected": 15,
+      "status": "constructed",
+      "tickers": [
+        "NVDA",
+        "PWR",
+        "LLY",
+        "SNPS",
+        "CDNS",
+        "AAPL",
+        "COST",
+        "MCK",
+        "TSLA",
+        "ODFL",
+        "KLAC",
+        "CMG",
+        "AVGO",
+        "AJG",
+        "AMD"
+      ],
+      "weights": {
+        "NVDA": 0.039508153246321065,
+        "PWR": 0.18093048451667337,
+        "LLY": 0.29010600830762884,
+        "SNPS": 0.02000000000000012,
+        "CDNS": 0.02,
+        "AAPL": 0.02000000000000003,
+        "COST": 0.020000000000000098,
+        "MCK": 0.145203738826442,
+        "TSLA": 0.08978404810775681,
+        "ODFL": 0.02,
+        "KLAC": 0.020000000000000216,
+        "CMG": 0.07446756699517731,
+        "AVGO": 0.02000000000000009,
+        "AJG": 0.020000000000000104,
+        "AMD": 0.02
+      },
+      "in_sample_train": {
+        "n_days": 1257,
+        "start": "2019-01-03",
+        "end": "2023-12-29",
+        "mean_annual_return": 0.4366306266020237,
+        "annual_vol": 0.23536863439814182,
+        "sharpe": 1.7750302811600096,
+        "total_return": 6.67578550676651,
+        "max_drawdown": -0.30189334529594036,
+        "hist_var_95_1d": 0.02104039091494949,
+        "hist_es_95_1d": 0.03299780612253342,
+        "hist_var_99_1d": 0.03757760937557556,
+        "hist_es_99_1d": 0.0552010765367655
+      },
+      "out_of_sample_test": {
+        "n_days": 735,
+        "start": "2024-01-02",
+        "end": "2026-12-04",
+        "mean_annual_return": 0.3399928639527943,
+        "annual_vol": 0.2121733785666185,
+        "sharpe": 1.4014918392321358,
+        "total_return": 1.52370193089557,
+        "max_drawdown": -0.1768069610284917,
+        "hist_var_95_1d": 0.018246680470806208,
+        "hist_es_95_1d": 0.028720049904699226,
+        "hist_var_99_1d": 0.03498133239400357,
+        "hist_es_99_1d": 0.04405201568076677
+      },
+      "equal_weight_same_holdings_test": {
+        "n_days": 735,
+        "start": "2024-01-02",
+        "end": "2026-12-04",
+        "mean_annual_return": 0.28901845071455257,
+        "annual_vol": 0.23268968823394426,
+        "sharpe": 1.0588558831084571,
+        "total_return": 1.1471098581357397,
+        "max_drawdown": -0.21851749115198793,
+        "hist_var_95_1d": 0.02131737009905307,
+        "hist_es_95_1d": 0.032442303839195746,
+        "hist_var_99_1d": 0.041455166703180724,
+        "hist_es_99_1d": 0.05100297567214769
+      },
+      "test_ticker_days_without_return": 0
+    }
+  }
+}

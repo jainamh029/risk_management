@@ -1,0 +1,184 @@
+{
+  "info": {
+    "horizon_trading_days": 63,
+    "features": [
+      "ret_5",
+      "mom_20",
+      "mom_60",
+      "mom_126",
+      "vol_20",
+      "vol_60",
+      "skew_60",
+      "kurt_60",
+      "dist_ma20",
+      "dist_ma50",
+      "drawdown_60"
+    ],
+    "n_eligible_stocks": 452,
+    "train_samples": 94371,
+    "train_first_feature_date": "2019-07-10",
+    "train_last_feature_date": "2023-09-25",
+    "train_last_target_end_date": "2023-12-22",
+    "test_samples": 300984,
+    "test_first_feature_date": "2024-01-02",
+    "test_last_feature_date": "2026-09-04",
+    "final_model_train_samples": 160201,
+    "final_model_last_feature_date": "2026-08-31",
+    "latest_feature_date": "2026-12-04",
+    "latest_forecasts": 445,
+    "rf_params": {
+      "n_estimators": 200,
+      "max_depth": 8,
+      "min_samples_leaf": 100,
+      "max_features": "sqrt",
+      "n_jobs": -1
+    },
+    "gb_params": {
+      "n_estimators": 150,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.7
+    },
+    "rf_weight": 0.5,
+    "seed": 0
+  },
+  "models": {
+    "random_forest": {
+      "n_test_samples": 300984,
+      "oos_r2_vs_training_mean": -0.01277432600054551,
+      "oos_r2_status": "defined",
+      "direction_accuracy": 0.5364637322914175,
+      "rank_ic_all_dates": {
+        "n": 672,
+        "mean": 0.020747006860394983,
+        "std": 0.1773462351727793,
+        "std_error": 0.006841279547581205,
+        "t_stat": 3.0326208300799915
+      },
+      "rank_ic_nonoverlapping": {
+        "n": 11,
+        "mean": 0.04400881006633647,
+        "std": 0.23359079316617012,
+        "std_error": 0.07043027412851824,
+        "t_stat": 0.6248564358280223
+      },
+      "quintile_spread_all_dates": {
+        "n": 672,
+        "mean": 0.03285512086498442,
+        "std": 0.09870313413954072,
+        "std_error": 0.0038075560623722134,
+        "t_stat": 8.6289263576896
+      },
+      "quintile_spread_nonoverlapping": {
+        "n": 11,
+        "mean": 0.04837744527076777,
+        "std": 0.13558825446549386,
+        "std_error": 0.04088139691284302,
+        "t_stat": 1.183360866408404
+      }
+    },
+    "gradient_boosting": {
+      "n_test_samples": 300984,
+      "oos_r2_vs_training_mean": -0.06633921804187937,
+      "oos_r2_status": "defined",
+      "direction_accuracy": 0.5326528984929432,
+      "rank_ic_all_dates": {
+        "n": 672,
+        "mean": 0.02000112939980166,
+        "std": 0.1821153896878112,
+        "std_error": 0.007025253677120269,
+        "t_stat": 2.847033049488449
+      },
+      "rank_ic_nonoverlapping": {
+        "n": 11,
+        "mean": 0.044406419365477,
+        "std": 0.25629392782708077,
+        "std_error": 0.07727552678625943,
+        "t_stat": 0.574650490423742
+      },
+      "quintile_spread_all_dates": {
+        "n": 672,
+        "mean": 0.03427486326679727,
+        "std": 0.1016772770787252,
+        "std_error": 0.0039222861170677805,
+        "t_stat": 8.738491339948562
+      },
+      "quintile_spread_nonoverlapping": {
+        "n": 11,
+        "mean": 0.042704958277362086,
+        "std": 0.1441503307413133,
+        "std_error": 0.043462960043142713,
+        "t_stat": 0.982559821856859
+      }
+    },
+    "ensemble": {
+      "n_test_samples": 300984,
+      "oos_r2_vs_training_mean": -0.0345383342848784,
+      "oos_r2_status": "defined",
+      "direction_accuracy": 0.5349553464635994,
+      "rank_ic_all_dates": {
+        "n": 672,
+        "mean": 0.02067630007312214,
+        "std": 0.18127638397298362,
+        "std_error": 0.0069928883290114605,
+        "t_stat": 2.9567610835914797
+      },
+      "rank_ic_nonoverlapping": {
+        "n": 11,
+        "mean": 0.044204403720923845,
+        "std": 0.24882091456182903,
+        "std_error": 0.07502232850860592,
+        "t_stat": 0.5892166318971703
+      },
+      "quintile_spread_all_dates": {
+        "n": 672,
+        "mean": 0.0342211736579099,
+        "std": 0.10125528271025808,
+        "std_error": 0.0039060073308878765,
+        "t_stat": 8.761164728825808
+      },
+      "quintile_spread_nonoverlapping": {
+        "n": 11,
+        "mean": 0.052303091548932625,
+        "std": 0.14772972325061703,
+        "std_error": 0.04454218749139445,
+        "t_stat": 1.1742371557085647
+      }
+    }
+  },
+  "baselines": {
+    "training_mean_forecast": {
+      "value": 0.035749768112223496,
+      "direction_accuracy": 0.5718078037370757
+    },
+    "share_of_test_samples_with_positive_return": 0.5718078037370757,
+    "rank_ic_mom_60_all_dates": {
+      "n": 672,
+      "mean": -0.029413619428668724,
+      "std": 0.14883914033656,
+      "std_error": 0.005741594489852282,
+      "t_stat": -5.122900873730194
+    },
+    "rank_ic_mom_60_nonoverlapping": {
+      "n": 11,
+      "mean": -0.06907199183738474,
+      "std": 0.1906058606669955,
+      "std_error": 0.057469829334107686,
+      "t_stat": -1.2018826684837796
+    },
+    "rank_ic_mom_126_all_dates": {
+      "n": 672,
+      "mean": 0.007523029893637593,
+      "std": 0.13604046069824507,
+      "std_error": 0.00524787470403138,
+      "t_stat": 1.4335383975266132
+    },
+    "rank_ic_mom_126_nonoverlapping": {
+      "n": 11,
+      "mean": 0.03254564319456538,
+      "std": 0.15899312448381708,
+      "std_error": 0.04793823074173544,
+      "t_stat": 0.6789078923230025
+    }
+  }
+}
