@@ -1,5 +1,5 @@
 {
-  "downloaded_utc": "2026-12-04T11:26:06Z",
+  "downloaded_utc": "2026-12-05T04:03:25Z",
   "fewer_than_250_valid_prices": {
     "AVB": 1,
     "EA": 1,
@@ -11,7 +11,7 @@
   "internal_gap_counts": {
     "PARA": 2
   },
-  "last_date": "2026-12-03",
+  "last_date": "2026-12-04",
   "listed_after_start": [
     "ABNB",
     "AGL",
@@ -30,8 +30,8 @@
     "VLTO",
     "WBD"
   ],
-  "n_dates": 1992,
-  "requested_end_exclusive": "2026-12-04",
+  "n_dates": 1993,
+  "requested_end_exclusive": "2026-12-05",
   "requested_start": "2019-01-01",
   "risk_free_note": "13-week T-bill yield in percent per year; analyses use its average over the analysis window",
   "risk_free_series": "^IRX",
@@ -555,6 +555,45 @@
         "AES"
       ],
       "utc": "2026-12-04T11:26:06Z"
+    },
+    {
+      "last_date_after": "2026-12-04",
+      "last_date_before": "2026-12-03",
+      "mode": "incremental",
+      "new_rows": 1,
+      "risk_free": "1 new day(s) appended",
+      "tickers_added": [],
+      "tickers_appended": 432,
+      "tickers_refreshed_in_full": [
+        "AME",
+        "BAC",
+        "CHRW",
+        "D",
+        "EBAY",
+        "ELV",
+        "EXC",
+        "GM",
+        "KHC",
+        "KIM",
+        "KMB",
+        "LHX",
+        "MOS",
+        "NDAQ",
+        "NOV",
+        "NTRS",
+        "PEP",
+        "TAP",
+        "TPR",
+        "TT",
+        "UNP",
+        "WDC",
+        "WM",
+        "WY"
+      ],
+      "tickers_refused": [
+        "AES"
+      ],
+      "utc": "2026-12-05T04:03:25Z"
     }
   ]
 }

@@ -39,41 +39,41 @@ Later, `python scripts/update_data.py --rebuild` adds only the new days and rege
 | Item | Value |
 |---|---|
 | Source | Yahoo Finance via yfinance, split and dividend adjusted close |
-| Downloaded (UTC) | 2026-12-04T11:26:06Z |
-| Date range | 2019-01-02 to 2026-12-03 (1992 trading days) |
+| Downloaded (UTC) | 2026-12-05T04:03:25Z |
+| Date range | 2019-01-02 to 2026-12-04 (1993 trading days) |
 | Tickers requested | 483 |
 | Tickers returned | 462 (452 stocks, 10 ETFs) |
 | Tickers Yahoo returned nothing for | 21 |
-| Average 13-week T-bill yield, whole range | 2.761% |
+| Average 13-week T-bill yield, whole range | 2.762% |
 
 ### VaR backtest (one-day forecasts, window of 250 days)
 
 | Method | Confidence | Tickers | Forecasts | Pooled breach rate | Expected | Share of tickers rejected (Kupiec, 5%) | Tickers with zero breaches |
 |---|---|---|---|---|---|---|---|
-| historical | 95% | 458 | 791,930 | 5.72% | 5.00% | 18.6% | 0 |
-| historical | 99% | 458 | 791,930 | 1.60% | 1.00% | 64.4% | 0 |
-| normal | 95% | 458 | 791,930 | 4.66% | 5.00% | 14.2% | 0 |
-| normal | 99% | 458 | 791,930 | 1.95% | 1.00% | 90.6% | 0 |
+| historical | 95% | 458 | 792,385 | 5.72% | 5.00% | 18.6% | 0 |
+| historical | 99% | 458 | 792,385 | 1.60% | 1.00% | 64.4% | 0 |
+| normal | 95% | 458 | 792,385 | 4.66% | 5.00% | 14.2% | 0 |
+| normal | 99% | 458 | 792,385 | 1.95% | 1.00% | 90.6% | 0 |
 
-Denominator: the 458 tickers are all tickers with enough history, including 10 ETFs; the 448 stocks alone account for 774,520 of the 791,930 forecasts. Each forecast is one ticker on one day.
+Denominator: the 458 tickers are all tickers with enough history, including 10 ETFs; the 448 stocks alone account for 774,965 of the 792,385 forecasts. Each forecast is one ticker on one day.
 
-### Latest one-day VaR and ES for SPY (most recent 250 days, ending 2026-12-03)
+### Latest one-day VaR and ES for SPY (most recent 250 days, ending 2026-12-04)
 
 | Method | VaR 95% | ES 95% | VaR 99% | ES 99% |
 |---|---|---|---|---|
-| historical | 1.49% | 2.15% | 2.31% | 3.54% |
-| normal | 1.52% | 1.92% | 2.16% | 2.49% |
+| historical | 1.51% | 2.15% | 2.31% | 3.54% |
+| normal | 1.53% | 1.93% | 2.18% | 2.51% |
 
 VaR and ES are shown as the loss, in percent of position value, for one trading day. 455 tickers had a complete window; 7 did not and are excluded, not filled.
 
-### Portfolio experiment: chosen with data to 2023-12-29, evaluated on 2024-01-02 to 2026-12-03
+### Portfolio experiment: chosen with data to 2023-12-29, evaluated on 2024-01-02 to 2026-12-04
 
 | Preset | Status | Stocks passing screen | Holdings | Sharpe, training (in-sample) | Sharpe, test (out-of-sample) | Total return, test | Max drawdown, test | Sharpe, same holdings equal-weighted, test | Total return, same holdings equal-weighted, test |
 |---|---|---|---|---|---|---|---|---|---|
 | conservative | not constructed | 0 | - | - | - | - | - | - | - |
-| balanced | constructed | 6 | 6 | 0.92 | 1.22 | 83.7% | -16.5% | 0.85 | 54.3% |
-| aggressive | constructed | 258 | 15 | 1.78 | 1.42 | 154.8% | -17.7% | 1.10 | 120.8% |
-| SPY (benchmark) | - | - | - | - | 0.83 | 60.6% | -18.8% | - | - |
+| balanced | constructed | 6 | 6 | 0.92 | 1.24 | 85.6% | -16.5% | 0.86 | 55.6% |
+| aggressive | constructed | 258 | 15 | 1.78 | 1.40 | 152.4% | -17.7% | 1.06 | 114.7% |
+| SPY (benchmark) | - | - | - | - | 0.79 | 58.2% | -18.8% | - | - |
 
 Risk-free rate used: 1.884% (training) and 4.263% (test), the average 13-week T-bill yield over each period. 436 stocks had a complete training history and were eligible.
 
@@ -81,12 +81,12 @@ Risk-free rate used: 1.884% (training) and 4.263% (test), the average 13-week T-
 
 ### Forecasting the 63-day return: out-of-sample evaluation
 
-Pooled models trained on 94,371 samples (feature dates 2019-07-10 to 2023-09-25; every target window ends by 2023-12-22) and tested on 300,538 samples (feature dates 2024-01-02 to 2026-09-03). The latest forecast uses features from 2026-12-03 for 445 stocks.
+Pooled models trained on 94,371 samples (feature dates 2019-07-10 to 2023-09-25; every target window ends by 2023-12-22) and tested on 300,984 samples (feature dates 2024-01-02 to 2026-09-04). The latest forecast uses features from 2026-12-04 for 445 stocks.
 | Model | R squared vs training mean | Direction accuracy (up vs not up) | Rank IC, non-overlapping periods | Rank IC, all dates | Top-fifth minus bottom-fifth return, non-overlapping |
 |---|---|---|---|---|---|
-| random forest | -1.27% | 53.6% | 0.044 (se 0.070, t 0.62, n 11) | 0.021 | 4.84% |
-| gradient boosting | -6.64% | 53.2% | 0.045 (se 0.077, t 0.59, n 11) | 0.021 | 5.08% |
-| ensemble | -3.45% | 53.5% | 0.044 (se 0.075, t 0.59, n 11) | 0.021 | 5.05% |
+| random forest | -1.28% | 53.6% | 0.044 (se 0.070, t 0.62, n 11) | 0.021 | 4.84% |
+| gradient boosting | -6.63% | 53.3% | 0.044 (se 0.077, t 0.57, n 11) | 0.020 | 4.27% |
+| ensemble | -3.45% | 53.5% | 0.044 (se 0.075, t 0.59, n 11) | 0.021 | 5.23% |
 | baseline: training-mean forecast | 0.00% | 57.2% | - | - | - |
 | baseline: mom 60 momentum feature alone | - | - | -0.069 (se 0.057, t -1.20, n 11) | -0.029 | - |
 | baseline: mom 126 momentum feature alone | - | - | 0.033 (se 0.048, t 0.68, n 11) | 0.008 | - |
@@ -105,18 +105,18 @@ Source: Wikipedia's current constituents (revision 1381923657) and table of inde
 | Stocks that were members on some dates only | 105 |
 | Stocks that were not members on any date, matching by symbol | 11 (5 with price data: AGL, DINO, EQR, FNF, PARA) |
 | Current index members that are not in the list | 91 |
-| Index members with price data in this snapshot | 74.9% on 2019-01-02, 81.5% on 2026-12-03, 82.9% on average |
-| Backtested forecast days on which the stock was an index member | 94.9% of 774,520 |
+| Index members with price data in this snapshot | 74.9% on 2019-01-02, 81.5% on 2026-12-04, 82.9% on average |
+| Backtested forecast days on which the stock was an index member | 94.9% of 774,965 |
 | Source tables that contradict each other | SATS |
 
-Pooled breach rate over all backtested days, and over only the days when the stock was an index member. Both columns use stocks only (448 stocks, 774,520 forecasts, of which 735,406 fall on member days), because ETFs have no index membership; the "All days" column therefore differs slightly from the table above, which includes the ETFs:
+Pooled breach rate over all backtested days, and over only the days when the stock was an index member. Both columns use stocks only (448 stocks, 774,965 forecasts, of which 735,816 fall on member days), because ETFs have no index membership; the "All days" column therefore differs slightly from the table above, which includes the ETFs:
 
 | Method | Confidence | All days | Member days only | Expected |
 |---|---|---|---|---|
-| historical | 95% | 5.725% | 5.712% | 5.00% |
-| historical | 99% | 1.597% | 1.592% | 1.00% |
-| normal | 95% | 4.645% | 4.655% | 5.00% |
-| normal | 99% | 1.942% | 1.940% | 1.00% |
+| historical | 95% | 5.724% | 5.711% | 5.00% |
+| historical | 99% | 1.596% | 1.591% | 1.00% |
+| normal | 95% | 4.644% | 4.653% | 5.00% |
+| normal | 99% | 1.942% | 1.939% | 1.00% |
 
 Matching is by ticker symbol. A company that changed its symbol cannot be matched, so some of the stocks counted as non-members are renamed members; the history table itself records, for example, HFC (the earlier symbol of DINO) as a member until 2021-06-04, and describes Equity Residential as renamed. These were not resolved.
 
