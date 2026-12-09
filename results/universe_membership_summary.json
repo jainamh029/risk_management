@@ -19,7 +19,7 @@
     "note": "Wikipedia is not the official S&P Dow Jones Indices record"
   },
   "window_start": "2019-01-02",
-  "window_end": "2026-12-07",
+  "window_end": "2026-12-08",
   "tickers_in_list": 483,
   "etfs_in_list": 10,
   "stocks_in_list": 473,
@@ -137,51 +137,51 @@
   "coverage_of_index_by_price_data": {
     "first_date": 0.7490118577075099,
     "last_date": 0.8151093439363817,
-    "mean": 0.8293259504292353,
+    "mean": 0.8293188243106925,
     "min": 0.7470355731225297
   },
   "backtest": {
     "stocks_tested": 448,
-    "forecast_days": 775410,
-    "forecast_days_while_member": 736226,
-    "share_while_member": 0.9494667337279633
+    "forecast_days": 775855,
+    "forecast_days_while_member": 736636,
+    "share_while_member": 0.9494506061055223
   },
   "pooled_breach_rate_members_only": [
     {
       "method": "historical",
       "confidence": 0.95,
-      "breach_rate_all_days": 0.05723939593247443,
-      "breach_rate_member_days_only": 0.05711289739835322,
+      "breach_rate_all_days": 0.057222032467406925,
+      "breach_rate_member_days_only": 0.057094684484602976,
       "expected_rate": 0.050000000000000044,
-      "forecast_days_all": 775410,
-      "forecast_days_member_only": 736226
+      "forecast_days_all": 775855,
+      "forecast_days_member_only": 736636
     },
     {
       "method": "historical",
       "confidence": 0.99,
-      "breach_rate_all_days": 0.01595671967088379,
-      "breach_rate_member_days_only": 0.01590544207892685,
+      "breach_rate_all_days": 0.015951434224178485,
+      "breach_rate_member_days_only": 0.01590066192800786,
       "expected_rate": 0.010000000000000009,
-      "forecast_days_all": 775410,
-      "forecast_days_member_only": 736226
+      "forecast_days_all": 775855,
+      "forecast_days_member_only": 736636
     },
     {
       "method": "normal",
       "confidence": 0.95,
-      "breach_rate_all_days": 0.04643349969693453,
-      "breach_rate_member_days_only": 0.04652919076479233,
+      "breach_rate_all_days": 0.04641717846762604,
+      "breach_rate_member_days_only": 0.04651279600779761,
       "expected_rate": 0.050000000000000044,
-      "forecast_days_all": 775410,
-      "forecast_days_member_only": 736226
+      "forecast_days_all": 775855,
+      "forecast_days_member_only": 736636
     },
     {
       "method": "normal",
       "confidence": 0.99,
-      "breach_rate_all_days": 0.019412955726647838,
-      "breach_rate_member_days_only": 0.019383993501995312,
+      "breach_rate_all_days": 0.019405687918489924,
+      "breach_rate_member_days_only": 0.01937727724412057,
       "expected_rate": 0.010000000000000009,
-      "forecast_days_all": 775410,
-      "forecast_days_member_only": 736226
+      "forecast_days_all": 775855,
+      "forecast_days_member_only": 736636
     }
   ],
   "source_inconsistencies": {
