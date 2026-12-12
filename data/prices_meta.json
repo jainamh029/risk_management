@@ -1,5 +1,5 @@
 {
-  "downloaded_utc": "2026-12-11T11:55:05Z",
+  "downloaded_utc": "2026-12-12T12:07:10Z",
   "fewer_than_250_valid_prices": {
     "AVB": 1,
     "EA": 1,
@@ -11,7 +11,7 @@
   "internal_gap_counts": {
     "PARA": 2
   },
-  "last_date": "2026-12-10",
+  "last_date": "2026-12-11",
   "listed_after_start": [
     "ABNB",
     "AGL",
@@ -30,8 +30,8 @@
     "VLTO",
     "WBD"
   ],
-  "n_dates": 1997,
-  "requested_end_exclusive": "2026-12-11",
+  "n_dates": 1998,
+  "requested_end_exclusive": "2026-12-12",
   "requested_start": "2019-01-01",
   "risk_free_note": "13-week T-bill yield in percent per year; analyses use its average over the analysis window",
   "risk_free_series": "^IRX",
@@ -674,6 +674,29 @@
         "AES"
       ],
       "utc": "2026-12-11T11:55:05Z"
+    },
+    {
+      "last_date_after": "2026-12-11",
+      "last_date_before": "2026-12-10",
+      "mode": "incremental",
+      "new_rows": 1,
+      "risk_free": "1 new day(s) appended",
+      "tickers_added": [],
+      "tickers_appended": 448,
+      "tickers_refreshed_in_full": [
+        "ADP",
+        "BKNG",
+        "CB",
+        "CME",
+        "GRMN",
+        "TXT",
+        "WMB",
+        "WMT"
+      ],
+      "tickers_refused": [
+        "AES"
+      ],
+      "utc": "2026-12-12T12:07:10Z"
     }
   ]
 }
