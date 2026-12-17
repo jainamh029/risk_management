@@ -1,5 +1,5 @@
 {
-  "downloaded_utc": "2026-12-15T16:24:27Z",
+  "downloaded_utc": "2026-12-17T03:00:08Z",
   "fewer_than_250_valid_prices": {
     "AVB": 1,
     "EA": 1,
@@ -11,7 +11,7 @@
   "internal_gap_counts": {
     "PARA": 2
   },
-  "last_date": "2026-12-14",
+  "last_date": "2026-12-16",
   "listed_after_start": [
     "ABNB",
     "AGL",
@@ -30,8 +30,8 @@
     "VLTO",
     "WBD"
   ],
-  "n_dates": 1999,
-  "requested_end_exclusive": "2026-12-15",
+  "n_dates": 2001,
+  "requested_end_exclusive": "2026-12-17",
   "requested_start": "2019-01-01",
   "risk_free_note": "13-week T-bill yield in percent per year; analyses use its average over the analysis window",
   "risk_free_series": "^IRX",
@@ -715,6 +715,48 @@
       ],
       "tickers_refused": [],
       "utc": "2026-12-15T16:24:27Z"
+    },
+    {
+      "last_date_after": "2026-12-16",
+      "last_date_before": "2026-12-14",
+      "mode": "incremental",
+      "new_rows": 2,
+      "risk_free": "2 new day(s) appended",
+      "tickers_added": [],
+      "tickers_appended": 427,
+      "tickers_refreshed_in_full": [
+        "ALLE",
+        "BBY",
+        "CCI",
+        "CPT",
+        "DIS",
+        "DLR",
+        "DPZ",
+        "DVN",
+        "ECL",
+        "EEM",
+        "EFA",
+        "EXR",
+        "GILD",
+        "HCA",
+        "ICE",
+        "IRM",
+        "IVV",
+        "IWM",
+        "LDOS",
+        "MRK",
+        "MSI",
+        "PHM",
+        "PLD",
+        "PSA",
+        "TMO",
+        "TROW",
+        "UDR",
+        "VICI",
+        "VRSK"
+      ],
+      "tickers_refused": [],
+      "utc": "2026-12-17T03:00:08Z"
     }
   ]
 }

@@ -11,24 +11,24 @@
     "min_assets": 4
   },
   "data": {
-    "downloaded_utc": "2026-12-15T16:24:27Z",
+    "downloaded_utc": "2026-12-17T03:00:08Z",
     "first_date": "2019-01-02",
-    "last_date": "2026-12-14",
-    "n_dates": 1999,
+    "last_date": "2026-12-16",
+    "n_dates": 2001,
     "tickers_requested": 483,
     "tickers_returned": 462,
     "tickers_failed": 21,
     "etfs_returned": 10,
     "stocks_returned": 452,
-    "risk_free_all": 0.027662015999560193,
+    "risk_free_all": 0.02767708145049184,
     "risk_free_train": 0.018844173310042487,
-    "risk_free_test": 0.042632118703221825
+    "risk_free_test": 0.04263239563714768
   },
   "var_latest": {
     "n_tickers": 455,
     "excluded_incomplete_window": 7,
-    "window_start": "2025-12-16",
-    "window_end": "2026-12-14"
+    "window_start": "2025-12-18",
+    "window_end": "2026-12-16"
   },
   "backtest": {
     "n_tickers": 458
