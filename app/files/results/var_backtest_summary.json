@@ -1,0 +1,50 @@
+[
+  {
+    "method": "historical",
+    "confidence": 0.95,
+    "n_tickers": 458,
+    "total_forecasts": 796025,
+    "total_breaches": 45735,
+    "mean_ticker_breach_rate": 0.05746360497227918,
+    "share_rejected": 0.21179039301310043,
+    "pooled_breach_rate": 0.05745422568386671,
+    "expected_rate": 0.050000000000000044,
+    "zero_breach_tickers": 0
+  },
+  {
+    "method": "historical",
+    "confidence": 0.99,
+    "n_tickers": 458,
+    "total_forecasts": 796025,
+    "total_breaches": 12772,
+    "mean_ticker_breach_rate": 0.01603770641892803,
+    "share_rejected": 0.6615720524017468,
+    "pooled_breach_rate": 0.01604472221349832,
+    "expected_rate": 0.010000000000000009,
+    "zero_breach_tickers": 0
+  },
+  {
+    "method": "normal",
+    "confidence": 0.95,
+    "n_tickers": 458,
+    "total_forecasts": 796025,
+    "total_breaches": 37250,
+    "mean_ticker_breach_rate": 0.0467404735812389,
+    "share_rejected": 0.1462882096069869,
+    "pooled_breach_rate": 0.04679501271944977,
+    "expected_rate": 0.050000000000000044,
+    "zero_breach_tickers": 0
+  },
+  {
+    "method": "normal",
+    "confidence": 0.99,
+    "n_tickers": 458,
+    "total_forecasts": 796025,
+    "total_breaches": 15583,
+    "mean_ticker_breach_rate": 0.01955284054399897,
+    "share_rejected": 0.9126637554585153,
+    "pooled_breach_rate": 0.0195760183411325,
+    "expected_rate": 0.010000000000000009,
+    "zero_breach_tickers": 0
+  }
+]
