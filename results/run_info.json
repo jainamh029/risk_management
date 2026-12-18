@@ -11,7 +11,7 @@
     "min_assets": 4
   },
   "data": {
-    "downloaded_utc": "2026-12-17T03:00:08Z",
+    "downloaded_utc": "2026-12-18T01:56:26Z",
     "first_date": "2019-01-02",
     "last_date": "2026-12-16",
     "n_dates": 2001,
@@ -20,9 +20,9 @@
     "tickers_failed": 21,
     "etfs_returned": 10,
     "stocks_returned": 452,
-    "risk_free_all": 0.02767708145049184,
+    "risk_free_all": 0.027684635354527417,
     "risk_free_train": 0.018844173310042487,
-    "risk_free_test": 0.04263239563714768
+    "risk_free_test": 0.04263262090823984
   },
   "var_latest": {
     "n_tickers": 455,

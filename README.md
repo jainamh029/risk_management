@@ -39,7 +39,7 @@ Later, `python scripts/update_data.py --rebuild` adds only the new days and rege
 | Item | Value |
 |---|---|
 | Source | Yahoo Finance via yfinance, split and dividend adjusted close |
-| Downloaded (UTC) | 2026-12-17T03:00:08Z |
+| Downloaded (UTC) | 2026-12-18T01:56:26Z |
 | Date range | 2019-01-02 to 2026-12-16 (2001 trading days) |
 | Tickers requested | 483 |
 | Tickers returned | 462 (452 stocks, 10 ETFs) |
