@@ -1,5 +1,5 @@
 {
-  "downloaded_utc": "2026-12-18T01:56:26Z",
+  "downloaded_utc": "2026-12-22T03:41:37Z",
   "fewer_than_250_valid_prices": {
     "AVB": 1,
     "EA": 1,
@@ -11,7 +11,7 @@
   "internal_gap_counts": {
     "PARA": 2
   },
-  "last_date": "2026-12-16",
+  "last_date": "2026-12-21",
   "listed_after_start": [
     "ABNB",
     "AGL",
@@ -30,8 +30,8 @@
     "VLTO",
     "WBD"
   ],
-  "n_dates": 2001,
-  "requested_end_exclusive": "2026-12-18",
+  "n_dates": 2004,
+  "requested_end_exclusive": "2026-12-22",
   "requested_start": "2019-01-01",
   "risk_free_note": "13-week T-bill yield in percent per year; analyses use its average over the analysis window",
   "risk_free_series": "^IRX",
@@ -41,6 +41,7 @@
     "AVB",
     "EA",
     "EQR",
+    "MKTX",
     "TECH",
     "WBD"
   ],
@@ -769,6 +770,39 @@
       "tickers_refreshed_in_full": [],
       "tickers_refused": [],
       "utc": "2026-12-18T01:56:26Z"
+    },
+    {
+      "last_date_after": "2026-12-21",
+      "last_date_before": "2026-12-16",
+      "mode": "incremental",
+      "new_rows": 3,
+      "risk_free": "downloaded again in full (the overlap did not match or could not be checked)",
+      "tickers_added": [],
+      "tickers_appended": 437,
+      "tickers_refreshed_in_full": [
+        "AGG",
+        "ALB",
+        "AVGO",
+        "CRM",
+        "DIA",
+        "DOC",
+        "DTE",
+        "FNF",
+        "HBAN",
+        "IFF",
+        "JCI",
+        "LUV",
+        "NDSN",
+        "OMC",
+        "PCAR",
+        "QQQ",
+        "SPY",
+        "VOO"
+      ],
+      "tickers_refused": [
+        "MKTX"
+      ],
+      "utc": "2026-12-22T03:41:37Z"
     }
   ]
 }
