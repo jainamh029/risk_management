@@ -19,12 +19,12 @@
     "train_first_feature_date": "2019-07-10",
     "train_last_feature_date": "2023-09-25",
     "train_last_target_end_date": "2023-12-22",
-    "test_samples": 307222,
+    "test_samples": 307667,
     "test_first_feature_date": "2024-01-02",
-    "test_last_feature_date": "2026-09-25",
+    "test_last_feature_date": "2026-09-28",
     "final_model_train_samples": 161538,
     "final_model_last_feature_date": "2026-09-22",
-    "latest_feature_date": "2026-12-24",
+    "latest_feature_date": "2026-12-28",
     "latest_forecasts": 444,
     "rf_params": {
       "n_estimators": 200,
@@ -44,16 +44,16 @@
   },
   "models": {
     "random_forest": {
-      "n_test_samples": 307222,
-      "oos_r2_vs_training_mean": -0.014066802237221898,
+      "n_test_samples": 307667,
+      "oos_r2_vs_training_mean": -0.014082081549445347,
       "oos_r2_status": "defined",
-      "direction_accuracy": 0.5370741678655826,
+      "direction_accuracy": 0.5372139358462233,
       "rank_ic_all_dates": {
-        "n": 686,
-        "mean": 0.016739349796041032,
-        "std": 0.17783942739329736,
-        "std_error": 0.006789940889446725,
-        "t_stat": 2.465315982655783
+        "n": 687,
+        "mean": 0.016431468699407648,
+        "std": 0.17789307341021135,
+        "std_error": 0.006787044080224863,
+        "t_stat": 2.421005154111693
       },
       "rank_ic_nonoverlapping": {
         "n": 11,
@@ -63,101 +63,101 @@
         "t_stat": 0.6200960643612946
       },
       "quintile_spread_all_dates": {
-        "n": 686,
-        "mean": 0.030574366084094758,
-        "std": 0.09900161449914854,
-        "std_error": 0.0037798992060539315,
-        "t_stat": 8.088672320977896
+        "n": 687,
+        "mean": 0.030425451919343725,
+        "std": 0.09900639669984411,
+        "std_error": 0.0037773296382179414,
+        "t_stat": 8.0547515926351
       },
       "quintile_spread_nonoverlapping": {
         "n": 11,
-        "mean": 0.048613712513584525,
-        "std": 0.13649784156305791,
-        "std_error": 0.04115564774164014,
-        "t_stat": 1.1812160707265098
+        "mean": 0.04861371313623706,
+        "std": 0.13649784228367906,
+        "std_error": 0.04115564795891559,
+        "t_stat": 1.1812160796196582
       }
     },
     "gradient_boosting": {
-      "n_test_samples": 307222,
-      "oos_r2_vs_training_mean": -0.06572639820868797,
+      "n_test_samples": 307667,
+      "oos_r2_vs_training_mean": -0.06586848396716971,
       "oos_r2_status": "defined",
-      "direction_accuracy": 0.5328882697202675,
+      "direction_accuracy": 0.5335183818869103,
       "rank_ic_all_dates": {
-        "n": 686,
-        "mean": 0.015770460195098087,
-        "std": 0.1813832083075558,
-        "std_error": 0.006925243073476762,
-        "t_stat": 2.2772428386662615
+        "n": 687,
+        "mean": 0.015252459244300872,
+        "std": 0.1826120189501468,
+        "std_error": 0.006967083082181215,
+        "t_stat": 2.1892173617550315
       },
       "rank_ic_nonoverlapping": {
         "n": 11,
-        "mean": 0.04329303967898093,
-        "std": 0.25334170594420136,
-        "std_error": 0.07638539839686057,
-        "t_stat": 0.5667711445851447
+        "mean": 0.04439091001160244,
+        "std": 0.2537710815033212,
+        "std_error": 0.07651485999901962,
+        "t_stat": 0.5801606382364317
       },
       "quintile_spread_all_dates": {
-        "n": 686,
-        "mean": 0.032201067012945055,
-        "std": 0.10177792377077675,
-        "std_error": 0.0038858991866065505,
-        "t_stat": 8.286644986553387
+        "n": 687,
+        "mean": 0.032229690294166356,
+        "std": 0.1023406340243318,
+        "std_error": 0.003904538726584448,
+        "t_stat": 8.254416859724618
       },
       "quintile_spread_nonoverlapping": {
         "n": 11,
-        "mean": 0.05047253054383616,
-        "std": 0.14642486489079293,
-        "std_error": 0.04414875789284035,
-        "t_stat": 1.1432378384539181
+        "mean": 0.05150071137397847,
+        "std": 0.14762260185417223,
+        "std_error": 0.04450988917511933,
+        "t_stat": 1.157062224337484
       }
     },
     "ensemble": {
-      "n_test_samples": 307222,
-      "oos_r2_vs_training_mean": -0.03508757977993571,
+      "n_test_samples": 307667,
+      "oos_r2_vs_training_mean": -0.034987098551795937,
       "oos_r2_status": "defined",
-      "direction_accuracy": 0.5353750707957112,
+      "direction_accuracy": 0.5356635583276724,
       "rank_ic_all_dates": {
-        "n": 686,
-        "mean": 0.016418397768591938,
-        "std": 0.18107157638031196,
-        "std_error": 0.006913344911206084,
-        "t_stat": 2.3748848031549503
+        "n": 687,
+        "mean": 0.015953468760671982,
+        "std": 0.18167490105285608,
+        "std_error": 0.006931329804353396,
+        "t_stat": 2.3016461791577143
       },
       "rank_ic_nonoverlapping": {
         "n": 11,
-        "mean": 0.04320541261765167,
-        "std": 0.24705274752715492,
-        "std_error": 0.07448920608854324,
-        "t_stat": 0.5800224607884074
+        "mean": 0.04416535164900847,
+        "std": 0.24683999103651896,
+        "std_error": 0.07442505759298396,
+        "t_stat": 0.5934204564615874
       },
       "quintile_spread_all_dates": {
-        "n": 686,
-        "mean": 0.03173260077196866,
-        "std": 0.10163133188695453,
-        "std_error": 0.0038803022824744635,
-        "t_stat": 8.17786823343382
+        "n": 687,
+        "mean": 0.03169689673199277,
+        "std": 0.10180852199438173,
+        "std_error": 0.003884237386382397,
+        "t_stat": 8.160391237445408
       },
       "quintile_spread_nonoverlapping": {
         "n": 11,
-        "mean": 0.04989205220333726,
-        "std": 0.14625752123484836,
-        "std_error": 0.044098301882129945,
-        "t_stat": 1.131382617332826
+        "mean": 0.052128311384616016,
+        "std": 0.14640278285468522,
+        "std_error": 0.0441420999084425,
+        "t_stat": 1.1809205156242712
       }
     }
   },
   "baselines": {
     "training_mean_forecast": {
-      "value": 0.03574976796164662,
-      "direction_accuracy": 0.5717494189869216
+      "value": 0.03574976792744149,
+      "direction_accuracy": 0.5718617856318682
     },
-    "share_of_test_samples_with_positive_return": 0.5717494189869216,
+    "share_of_test_samples_with_positive_return": 0.5718617856318682,
     "rank_ic_mom_60_all_dates": {
-      "n": 686,
-      "mean": -0.028426373043738358,
-      "std": 0.14751981281996077,
-      "std_error": 0.005632332625850157,
-      "t_stat": -5.04699827444009
+      "n": 687,
+      "mean": -0.028526114003077006,
+      "std": 0.14743543148626212,
+      "std_error": 0.005625012561207426,
+      "t_stat": -5.071297831369427
     },
     "rank_ic_mom_60_nonoverlapping": {
       "n": 11,
@@ -167,11 +167,11 @@
       "t_stat": -1.2018826684837796
     },
     "rank_ic_mom_126_all_dates": {
-      "n": 686,
-      "mean": 0.002184139257065094,
-      "std": 0.13969902077602867,
-      "std_error": 0.0053337333980787134,
-      "t_stat": 0.40949539357401177
+      "n": 687,
+      "mean": 0.0017929145563292295,
+      "std": 0.13997327492197056,
+      "std_error": 0.005340313530691498,
+      "t_stat": 0.33573207753161105
     },
     "rank_ic_mom_126_nonoverlapping": {
       "n": 11,
