@@ -1,5 +1,5 @@
 {
-  "downloaded_utc": "2026-12-31T03:23:08Z",
+  "downloaded_utc": "2027-01-01T03:31:04Z",
   "fewer_than_250_valid_prices": {
     "AVB": 1,
     "EA": 1,
@@ -11,7 +11,7 @@
   "internal_gap_counts": {
     "PARA": 2
   },
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "listed_after_start": [
     "ABNB",
     "AGL",
@@ -30,8 +30,8 @@
     "VLTO",
     "WBD"
   ],
-  "n_dates": 2010,
-  "requested_end_exclusive": "2026-12-31",
+  "n_dates": 2011,
+  "requested_end_exclusive": "2027-01-01",
   "requested_start": "2019-01-01",
   "risk_free_note": "13-week T-bill yield in percent per year; analyses use its average over the analysis window",
   "risk_free_series": "^IRX",
@@ -882,6 +882,36 @@
         "MKTX"
       ],
       "utc": "2026-12-31T03:23:08Z"
+    },
+    {
+      "last_date_after": "2026-12-31",
+      "last_date_before": "2026-12-30",
+      "mode": "incremental",
+      "new_rows": 1,
+      "risk_free": "1 new day(s) appended",
+      "tickers_added": [],
+      "tickers_appended": 438,
+      "tickers_refreshed_in_full": [
+        "ARE",
+        "BMY",
+        "BXP",
+        "DE",
+        "FITB",
+        "HST",
+        "ITW",
+        "MDLZ",
+        "MPWR",
+        "NUE",
+        "O",
+        "PCG",
+        "STLD",
+        "SYK",
+        "USB",
+        "VLTO",
+        "VTR"
+      ],
+      "tickers_refused": [],
+      "utc": "2027-01-01T03:31:04Z"
     }
   ]
 }
